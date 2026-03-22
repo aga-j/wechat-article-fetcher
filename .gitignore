@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+.env
+.venv
+venv/
+ENV/
+
+# 工作目录生成的文件（测试时产生）
+images/
+video_covers/
+*.html
+!skills/**/*.html
